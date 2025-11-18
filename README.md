@@ -15,6 +15,15 @@ An intelligent Chrome extension that helps you research and understand online co
 
 ---
 
+<img width="953" height="758" alt="image" src="https://github.com/user-attachments/assets/08cd609f-118b-4488-b47e-c1006559be4d" />
+
+---
+
+<img width="1532" height="883" alt="image" src="https://github.com/user-attachments/assets/95584cc2-0037-42fe-a85f-3954ef01de1b" />
+
+
+
+
 ## 🎯 Use Cases
 
 - **Students** - Understand difficult concepts while studying online
