@@ -8,10 +8,11 @@ An intelligent Chrome extension that helps you research and understand online co
 
 - **📝 Summarize** - Get concise summaries of selected text in simple language
 - **💡 Explain** - Understand complex topics with easy-to-understand explanations
-- **Explain in Hindi** - Get explanations in simple Hindi language
+- **🧩 Explain in Hindi** - Get explanations in simple Hindi language
 - **🌐 Translate** - Translate English text to Hindi instantly
 - **🔍 Suggest** - Get related topics and further reading suggestions
 - **📓 Research Notes** - Take and save notes locally while browsing
+- **⬇️ Download Notes as PDF** - Download the saved notes in Pdf format.
 
 ---
 
@@ -222,10 +223,5 @@ chrome.storage.local.set({ 'researchNotes': notes });
 ---
 
 ## 📈 Future Enhancements
-
-- [ ] Support for more languages (Spanish, French, German)
-- [ ] PDF text extraction and processing
-- [ ] Export notes to Markdown/PDF
 - [ ] Custom AI prompts
-- [ ] History of processed contents
 ---
