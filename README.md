@@ -139,10 +139,6 @@ research-assistant/
     ├── sidePanel.css
     ├── sidePanel.js
     ├── background.js
-    └── icons/
-        ├── icon16.png
-        ├── icon48.png
-        └── icon128.png
 ```
 
 ---
